@@ -92,8 +92,8 @@ Linear Regression outperforms the baseline on all three metrics and explains abo
 
 ## Team Contributions
 
-- **Md Ediar Farhan:** [add specific work]
-- **Solyman Rowshon Zihad:** [add specific work]
+- **Md Ediar Farhan:** [Handled the coding process and github uploads]
+- **Solyman Rowshon Zihad:** [Handled the report writing and Presentation Slides]
 
 ## Repository
 
